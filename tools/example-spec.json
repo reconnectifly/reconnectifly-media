@@ -1,0 +1,14 @@
+{
+  "category": "EXAM ALERT",
+  "hook": {"top": "CTET Day 2 tomorrow", "big": "9:30 AM", "label": "Gate closes. No entry after.", "sub": "5 things to check tonight", "telugu": "రేపు CTET పరీక్ష రాస్తున్నారా"},
+  "slides": [
+    {"kicker": "GATE TIMES", "big": "2:30 PM", "text": "Afternoon shift gate closes", "note": "Morning shift: 9:30 AM. Check your shift on the admit card."},
+    {"kicker": "CARRY", "text": "Printed admit card and one original photo ID", "telugu": "అడ్మిట్ కార్డు, ఫోటో ID తప్పనిసరి"},
+    {"kicker": "PEN", "text": "Blue or black ballpoint pen only", "note": "Pen-and-paper OMR exam"},
+    {"kicker": "NO NEGATIVE MARKS", "big": "150", "text": "Questions in 2 hrs 30 min. Attempt every one."},
+    {"kicker": "LEAVE AT HOME", "text": "Phone, smartwatch, calculator, bag, wallet"}
+  ],
+  "question": "Paper I or Paper II, which are you writing?",
+  "source": "ctet.nic.in and exam-day notices",
+  "poster": {"headline": "CTET Day 2: gate closes 9:30 AM", "sub": "13 December | Pen-and-paper (OMR)", "cards": [["Carry", "Printed admit card, original photo ID, blue/black ballpoint pen."], ["Leave", "Phone, smartwatch, calculator, bag, wallet."], ["Paper", "150 MCQs, 2 hrs 30 min, no negative marking."]]}
+}
