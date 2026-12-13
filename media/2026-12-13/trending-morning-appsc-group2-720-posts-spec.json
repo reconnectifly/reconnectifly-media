@@ -1,0 +1,15 @@
+{
+  "category": "AP GOVT JOBS",
+  "hook": {"top": "APPSC Group 2", "big": "720", "label": "Govt posts in Andhra Pradesh", "sub": "Last date extended: 21 Dec", "telugu": "గ్రూప్ 2 దరఖాస్తుకు ఇంకా సమయం ఉంది"},
+  "slides": [
+    {"kicker": "POSTS", "big": "720", "text": "471 Executive + 249 Non-Executive posts", "note": "Notification No. 37/2026"},
+    {"kicker": "BIGGEST POST", "big": "203", "text": "Deputy Tahsildar posts, plus 176 Deputy MPDO", "telugu": "డిప్యూటీ తహసీల్దార్ పోస్టులు 203"},
+    {"kicker": "ELIGIBILITY", "text": "A degree for most posts. Age 18 to 44.", "note": "Some posts need a specific degree. Age relaxation as per rules."},
+    {"kicker": "PAY SCALE", "text": "Rs 25,220 to Rs 1,30,580, depending on the post"},
+    {"kicker": "SCREENING TEST", "big": "21 Feb", "text": "Offline OMR test in 2027, 150 marks", "telugu": "స్క్రీనింగ్ పరీక్ష ఫిబ్రవరి 21"},
+    {"kicker": "HOW TO APPLY", "text": "OTPR first, then apply on psc.ap.gov.in", "note": "Last date 21 Dec, 11:59 PM. No agents needed, pay only the official fee."}
+  ],
+  "question": "Which post is your target? Comment DT or MPDO",
+  "source": "psc.ap.gov.in (Notification 37/2026)",
+  "poster": {"headline": "APPSC Group 2: 720 posts, apply by 21 Dec", "sub": "Last date extended | Screening test 21 Feb 2027", "cards": [["Posts", "203 Deputy Tahsildar, 176 Deputy MPDO, 40 GST Officer and more."], ["Who can apply", "A degree for most posts. Age 18 to 44, relaxation as per rules."], ["Apply", "OTPR, then psc.ap.gov.in. Official fee only, no agents."]]}
+}
