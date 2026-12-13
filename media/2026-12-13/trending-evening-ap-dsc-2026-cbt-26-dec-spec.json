@@ -1,0 +1,15 @@
+{
+  "category": "EXAM ALERT",
+  "hook": {"top": "AP DSC 2026", "big": "2,721", "label": "Teacher posts in Andhra Pradesh", "sub": "CBT starts 26 December", "telugu": "డీఎస్సీ పరీక్షకు 13 రోజులే ఉంది"},
+  "slides": [
+    {"kicker": "NEW EXAM DATE", "big": "26 Dec", "text": "CBT moved from 20 Dec to 26 Dec 2026", "note": "As per the 5 Dec web note. Subject-wise schedule to be announced.", "telugu": "పరీక్ష తేదీ డిసెంబర్ 26"},
+    {"kicker": "POSTS", "big": "2,721", "text": "1,205 SGT + 906 School Assistant and more", "note": "Also 350 Special Education and 260 society posts"},
+    {"kicker": "HALL TICKET", "text": "Release date to be announced on tet2dsc.apcfss.in", "telugu": "హాల్ టికెట్ త్వరలో"},
+    {"kicker": "FREE MOCK TEST", "text": "Official online mock test is live since 5 Dec", "note": "Practise the CBT screen before exam day"},
+    {"kicker": "MARKS", "big": "80 + 20", "text": "Written test 80 marks + APTET 20% weightage", "note": "For SGT and School Assistant posts"},
+    {"kicker": "STARTING BASIC PAY", "big": "Rs 21,230", "text": "SGT basic pay. School Assistant: Rs 28,940", "note": "As reported. Check the official notification."}
+  ],
+  "question": "SGT or SA? Comment your post",
+  "source": "tet2dsc.apcfss.in (web note, 5 Dec 2026)",
+  "poster": {"headline": "AP DSC 2026: 2,721 posts, CBT from 26 Dec", "sub": "Hall ticket to be announced | Free mock test live", "cards": [["Posts", "1,205 SGT, 906 School Assistant, 350 Special Education, 260 society posts."], ["Exam", "CBT from 26 Dec 2026. Written 80 marks + APTET 20% weightage."], ["Do now", "Take the official mock test and watch tet2dsc.apcfss.in for hall tickets."]]}
+}
