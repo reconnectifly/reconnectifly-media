@@ -1,0 +1,15 @@
+{
+  "category": "EXAM ALERT",
+  "hook": {"top": "AP & TG Board Exams 2027", "big": "72 days", "label": "Until Inter exams begin on 24 Feb", "sub": "Inter + 10th dates in one reel", "telugu": "ఇంటర్ పరీక్షలకు 72 రోజులే"},
+  "slides": [
+    {"kicker": "AP INTER (BIEAP)", "big": "24 Feb", "text": "Exams 24 Feb to 16 Mar 2027, 9 AM to 12 noon", "note": "Check your paper dates on bie.ap.gov.in", "telugu": "ఏపీ ఇంటర్ ఫిబ్రవరి 24 నుంచి"},
+    {"kicker": "TG INTER (TGBIE)", "big": "24 Feb", "text": "Exams 24 Feb to 20 Mar 2027, 9 AM to 12 noon", "note": "Tentative timetable. Final one awaited on tgbie.cgg.gov.in"},
+    {"kicker": "AP 10TH (BSEAP)", "big": "15 Mar", "text": "AP SSC exams 15 to 31 March 2027", "note": "Papers start 9:30 AM. bse.ap.gov.in", "telugu": "పదో తరగతి పరీక్షలు మార్చిలో"},
+    {"kicker": "TG 10TH (BSE TG)", "big": "18 Mar", "text": "TG SSC exams 18 March to 13 April 2027", "note": "Papers start 9:30 AM. bse.telangana.gov.in"},
+    {"kicker": "PRACTICALS FIRST", "big": "Feb", "text": "Inter practicals come before theory exams", "note": "TG 2nd year science: 1 to 10 Feb. Confirm dates with your college."},
+    {"kicker": "START NOW", "text": "Make a revision plan and solve old papers every week"}
+  ],
+  "question": "Inter or 10th? Comment your class",
+  "source": "bie.ap.gov.in, tgbie.cgg.gov.in, bse.ap.gov.in, bse.telangana.gov.in",
+  "poster": {"headline": "AP & TG Board Exams 2027: all dates", "sub": "72 days to Inter exams | Save and share", "cards": [["Inter", "AP: 24 Feb to 16 Mar. TG: 24 Feb to 20 Mar (tentative). 9 AM to 12 noon."], ["10th", "AP SSC: 15 to 31 March. TG SSC: 18 March to 13 April. From 9:30 AM."], ["Do now", "Practicals come first in Feb. Confirm with your college and revise weekly."]]}
+}
