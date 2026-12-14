@@ -1,0 +1,15 @@
+{
+  "category": "EXAM ALERT",
+  "hook": {"top": "JEE Main 2027", "big": "20 Jan", "label": "Session 1 exam begins", "sub": "City slip expected 30 Dec", "telugu": "జనవరి 20 నుంచి JEE Main"},
+  "slides": [
+    {"kicker": "EXAM DATES", "big": "6 days", "text": "20, 21, 22, 23, 24 and 28 January 2027", "note": "Two shifts a day. Check your date on the city slip."},
+    {"kicker": "CITY SLIP", "big": "30 Dec", "text": "Exam city intimation slip expected", "telugu": "పరీక్ష నగరం ముందే తెలుస్తుంది"},
+    {"kicker": "ADMIT CARD", "big": "13 Jan", "text": "Admit card download expected on jeemain.nta.nic.in"},
+    {"kicker": "PAPER 1 (B.E./B.TECH)", "big": "75", "text": "Questions, 300 marks, 3 hours", "note": "20 MCQs + 5 numerical per subject: Maths, Physics, Chemistry"},
+    {"kicker": "NEGATIVE MARKING", "big": "-1", "text": "For every wrong answer. Correct answer: +4", "telugu": "తప్పు జవాబుకు ఒక మార్కు కోత"},
+    {"kicker": "SECOND CHANCE", "big": "April", "text": "Session 2 expected 2 to 7 April 2027", "note": "Better of your two scores counts. Registration for Session 1 has closed."}
+  ],
+  "question": "Your target percentile? Comment 99, 95 or 90",
+  "source": "NTA notice (24 Oct 2026), jeemain.nta.nic.in",
+  "poster": {"headline": "JEE Main 2027: Session 1 from 20 Jan", "sub": "City slip expected 30 Dec | Admit card 13 Jan", "cards": [["Dates", "20, 21, 22, 23, 24 and 28 January 2027, computer-based."], ["Paper 1", "75 questions, 300 marks, 3 hours. +4 correct, -1 wrong."], ["Next", "Session 2 expected 2-7 April. Better score counts."]]}
+}
