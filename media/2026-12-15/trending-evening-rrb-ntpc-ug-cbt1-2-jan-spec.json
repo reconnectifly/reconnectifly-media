@@ -1,0 +1,15 @@
+{
+  "category": "RAILWAY JOBS",
+  "hook": {"top": "RRB NTPC UG CBT 1", "big": "2 Jan", "label": "Exam starts (tentative)", "sub": "1,688 posts | Salary & pattern", "telugu": "జనవరి 2 నుంచి RRB NTPC పరీక్షలు"},
+  "slides": [
+    {"kicker": "CBT 1 DATES", "big": "2-11 Jan", "text": "2, 4 to 9 and 11 January 2027", "note": "Tentative schedule. Confirm on your RRB website."},
+    {"kicker": "VACANCIES", "big": "1,688", "text": "700 Ticket Clerk, 600 Junior Clerk, 200 Accounts, 188 Trains Clerk"},
+    {"kicker": "SALARY", "big": "Rs 21,700", "text": "Basic pay, Commercial cum Ticket Clerk (Level 3)", "telugu": "జీతం రూ. 21,700 నుంచి", "note": "Other three posts: Level 2, Rs 19,900 basic"},
+    {"kicker": "CBT 1 PATTERN", "big": "100", "text": "Questions, 100 marks, 90 minutes", "note": "GA 40, Maths 30, Reasoning 30"},
+    {"kicker": "NEGATIVE MARKING", "big": "-1/3", "text": "One-third mark cut for each wrong answer", "telugu": "తప్పు జవాబుకు మార్కులు కోత"},
+    {"kicker": "CITY SLIP", "big": "10 days", "text": "City slip about 10 days before your exam", "note": "Admit card about 4 days before. Official RRB sites only."}
+  ],
+  "question": "Which post is your target? Comment TC or JC",
+  "source": "RRB tentative CBT 1 schedule (Dec 2026), CEN 07/2026, rrb.indianrailways.gov.in",
+  "poster": {"headline": "RRB NTPC UG: CBT 1 from 2 January", "sub": "1,688 posts | Tentative: 2, 4-9 & 11 Jan 2027", "cards": [["Salary", "Ticket Clerk Level 3: Rs 21,700 basic. Other posts Level 2: Rs 19,900."], ["CBT 1", "100 questions, 100 marks, 90 minutes. 1/3 mark cut per wrong answer."], ["Slips", "City slip ~10 days and admit card ~4 days before the exam. rrb.indianrailways.gov.in"]]}
+}
