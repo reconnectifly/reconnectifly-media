@@ -1,0 +1,15 @@
+{
+  "category": "TG EXAM ALERT",
+  "hook": {"top": "TG TET January 2027", "big": "3 Jan", "label": "Computer-based exam begins", "sub": "Hall ticket expected 28 Dec", "telugu": "జనవరి 3 నుంచి TG TET పరీక్షలు"},
+  "slides": [
+    {"kicker": "EXAM WINDOW", "big": "3-15 Jan", "text": "CBT between 3 and 15 January 2027", "note": "Two sessions: 9 to 11:30 AM and 2 to 4:30 PM"},
+    {"kicker": "HALL TICKET", "big": "28 Dec", "text": "Download expected from 28 December", "telugu": "హాల్ టికెట్ డిసెంబర్ 28 నుంచి"},
+    {"kicker": "TWO PAPERS", "text": "Paper I for Classes 1-5, Paper II for Classes 6-8", "note": "Writing both? You can teach Classes 1 to 8."},
+    {"kicker": "EACH PAPER", "big": "150", "text": "Questions, 150 marks, 2 hrs 30 min", "note": "No negative marking reported. Attempt every question."},
+    {"kicker": "PASS MARKS", "big": "60%", "text": "General/EWS. BC 50%, SC/ST/PwD 40%"},
+    {"kicker": "VALIDITY", "big": "Life", "text": "TGTET certificate valid for life", "telugu": "సర్టిఫికెట్ జీవితకాలం చెల్లుతుంది", "note": "Unless the Telangana government notifies otherwise"}
+  ],
+  "question": "Paper I or Paper II? Comment 1 or 2",
+  "source": "TGTET notification (13 Nov 2026), schooledu.telangana.gov.in",
+  "poster": {"headline": "TG TET 2027: exam from 3 January", "sub": "CBT 3-15 Jan | Hall ticket expected 28 Dec", "cards": [["Papers", "Paper I: Classes 1-5. Paper II: Classes 6-8. 150 marks each."], ["Pass marks", "General/EWS 60%, BC 50%, SC/ST/PwD 40%."], ["Validity", "TGTET certificate valid for life. Official: schooledu.telangana.gov.in"]]}
+}
