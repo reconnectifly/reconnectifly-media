@@ -1,0 +1,15 @@
+{
+  "category": "GOVT JOBS",
+  "hook": {"top": "BARC Scientific Officer 2027", "big": "Rs 74,000", "label": "Monthly stipend during training", "sub": "Last date 12 Jan 2027", "telugu": "B.Tech, M.Sc విద్యార్థులకు BARC అవకాశం"},
+  "slides": [
+    {"kicker": "WHO CAN APPLY", "big": "60%", "text": "B.E./B.Tech or M.Sc with 60% aggregate", "note": "Final-year students finishing by 31 July 2027 can apply"},
+    {"kicker": "AGE LIMIT", "big": "26", "text": "Max age for General, as on 1 Aug 2027", "note": "OBC (NCL) 29, SC/ST 31"},
+    {"kicker": "AFTER TRAINING", "big": "Rs 56,100", "text": "Basic pay at Pay Level 10", "telugu": "శిక్షణ తర్వాత లెవల్ 10 జీతం"},
+    {"kicker": "TWO WAYS IN", "text": "BARC online test or a valid GATE score", "note": "CBT expected 13-14 March 2027. Interview May-June."},
+    {"kicker": "FEE", "big": "Rs 500", "text": "General and OBC men only", "note": "Women, SC/ST, PwBD: no fee"},
+    {"kicker": "APPLY ONLY HERE", "big": "12 Jan", "text": "Last date (reported). Apply on barcocesexam.in", "telugu": "ఏజెంట్లు అవసరం లేదు"}
+  ],
+  "question": "GATE or BARC test? Comment your route",
+  "source": "barcocesexam.in, OCES/DGFS-2027 advertisement as reported",
+  "poster": {"headline": "BARC OCES 2027: Rs 74,000 stipend", "sub": "Apply from 16 Dec | Last date 12 Jan (reported)", "cards": [["Eligibility", "B.E./B.Tech or M.Sc, 60% aggregate. Age up to 26 (General)."], ["Selection", "BARC online test or GATE score, then interview."], ["Pay", "Level 10, basic Rs 56,100 after training. Apply: barcocesexam.in"]]}
+}
