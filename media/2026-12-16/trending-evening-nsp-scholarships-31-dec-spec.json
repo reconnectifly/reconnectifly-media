@@ -1,0 +1,15 @@
+{
+  "category": "SCHOLARSHIP",
+  "hook": {"top": "NSP Scholarships 2026-27", "big": "Rs 50,000", "label": "A year for girls in B.Tech or diploma", "sub": "Apply by 31 December", "telugu": "డిసెంబర్ 31 లోపు దరఖాస్తు చేయండి"},
+  "slides": [
+    {"kicker": "LAST DATE", "big": "31 Dec", "text": "Student applications close for most central schemes", "note": "Apply only on scholarships.gov.in"},
+    {"kicker": "AICTE PRAGATI", "big": "Rs 50,000", "text": "A year for girls in AICTE technical courses", "note": "Family income up to Rs 8 lakh, as per guidelines", "telugu": "అమ్మాయిలకు ఏడాదికి 50 వేలు"},
+    {"kicker": "AICTE SAKSHAM", "big": "Rs 50,000", "text": "A year for students with 40%+ disability", "note": "AICTE degree or diploma, income up to Rs 8 lakh"},
+    {"kicker": "PM-USP CSSS", "big": "Rs 12,000", "text": "A year in degree, Rs 20,000 in PG", "note": "Above 80th percentile in Class 12, income up to Rs 4.5 lakh"},
+    {"kicker": "BEFORE YOU APPLY", "text": "Finish OTR and Aadhaar eKYC first", "note": "Use an active Aadhaar-seeded bank account in your name", "telugu": "ఆధార్ eKYC ముందే పూర్తి చేయండి"},
+    {"kicker": "AFTER YOU APPLY", "big": "15 Jan", "text": "Institute verification ends. Follow up with your college."}
+  ],
+  "question": "Which scholarship are you applying for? Comment PRAGATI or CSSS",
+  "source": "scholarships.gov.in and NSP scheme guidelines",
+  "poster": {"headline": "NSP scholarships: apply by 31 Dec", "sub": "2026-27 | Only on scholarships.gov.in", "cards": [["AICTE Pragati", "Rs 50,000 a year for girls in AICTE technical courses. Saksham: same for 40%+ disability."], ["PM-USP CSSS", "Rs 12,000 a year in degree, Rs 20,000 in PG. Above 80th percentile in Class 12."], ["Before you apply", "OTR + Aadhaar eKYC, Aadhaar-seeded bank account. College verification till 15 Jan."]]}
+}
