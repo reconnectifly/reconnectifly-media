@@ -1,0 +1,15 @@
+{
+  "category": "RESULT ALERT",
+  "hook": {"top": "SSC CGL 2026 Tier 1", "big": "10,731", "label": "Central govt posts at stake", "sub": "Result expected soon", "telugu": "SSC CGL ఫలితాలు త్వరలో"},
+  "slides": [
+    {"kicker": "RESULT STATUS", "text": "Tier 1 result not out yet. Expected soon", "note": "Only on ssc.gov.in. No official date announced yet"},
+    {"kicker": "VACANCIES", "big": "10,731", "text": "Revised tentative vacancies across ministries", "note": "28 lakh+ applied, as reported"},
+    {"kicker": "MINIMUM MARKS", "big": "30%", "text": "To qualify Tier 1 for UR candidates", "note": "OBC/EWS 25%, others 20%. Cut-offs will be higher", "telugu": "కనీసం 30% మార్కులు అవసరం"},
+    {"kicker": "SALARY", "big": "Rs 47,600", "text": "Basic pay for Assistant Audit Officer, Level 8", "note": "7th Pay Commission pay matrix"},
+    {"kicker": "PAY RANGE", "text": "Level 4 Rs 25,500 to Level 8 Rs 47,600 basic", "note": "ASO, Income Tax Inspector: Level 7, Rs 44,900", "telugu": "బేసిక్ జీతం 25,500 నుంచి 47,600"},
+    {"kicker": "WHAT NEXT", "text": "Qualifiers go to Tier 2. Start prep now", "note": "Tier 2 dates come after the result"}
+  ],
+  "question": "Your target post? Comment ASO, AAO or INSPECTOR",
+  "source": "ssc.gov.in and reported notices",
+  "poster": {"headline": "SSC CGL 2026 result: expected soon", "sub": "10,731 posts | Check only on ssc.gov.in", "cards": [["Result status", "Tier 1 result not out yet. No official date announced. Tier 2 comes after the result."], ["Minimum marks", "UR 30%, OBC/EWS 25%, others 20% to qualify. Cut-offs will be higher."], ["Salary", "Level 4 Rs 25,500 to Level 8 Rs 47,600 basic. ASO and Inspector: Rs 44,900."]]}
+}
