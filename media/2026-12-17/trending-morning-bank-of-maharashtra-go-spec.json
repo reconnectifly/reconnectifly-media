@@ -1,0 +1,15 @@
+{
+  "category": "BANK JOBS",
+  "hook": {"top": "Bank of Maharashtra 2026", "big": "Rs 64,820", "label": "Starting basic pay, Scale II officer", "sub": "500 posts | Last date 31 Dec", "telugu": "బ్యాంక్ ఆఫీసర్ ఉద్యోగాలు"},
+  "slides": [
+    {"kicker": "VACANCIES", "big": "500", "text": "Generalist Officer, Scale II, posting across India", "note": "UR 203, OBC 135, SC 75, EWS 50, ST 37"},
+    {"kicker": "WHO CAN APPLY", "big": "3 years", "text": "Officer experience in a scheduled public or private bank", "note": "Plus any degree or CA. Contract service does not count.", "telugu": "3 ఏళ్ల బ్యాంక్ ఆఫీసర్ అనుభవం అవసరం"},
+    {"kicker": "AGE LIMIT", "big": "22-35", "text": "Years, as on 31 Oct 2026", "note": "Relaxation: SC/ST 5 years, OBC 3 years"},
+    {"kicker": "SELECTION", "big": "75 : 25", "text": "Online exam plus interview weightage", "note": "150-mark exam, 100-mark interview. Exam date to be announced."},
+    {"kicker": "FEE", "big": "Rs 1,180", "text": "UR, OBC and EWS, including GST", "note": "SC/ST/PwBD: Rs 118"},
+    {"kicker": "APPLY ONLY HERE", "big": "31 Dec", "text": "Last date. Apply only on the official bank site", "note": "bankofmaharashtra.bank.in, Current Openings", "telugu": "ఏజెంట్లు అవసరం లేదు"}
+  ],
+  "question": "Public or private bank? Comment yours",
+  "source": "Bank of Maharashtra GO Phase II 2026-27 advt, as reported",
+  "poster": {"headline": "Bank of Maharashtra: 500 officer posts", "sub": "Scale II | Basic Rs 64,820 | Last date 31 Dec", "cards": [["Eligibility", "Any degree or CA, plus 3 years as an officer in a scheduled bank. Age 22-35."], ["Selection", "Online exam and interview (75:25). Exam date to be announced."], ["Apply", "Official site only: Current Openings on Bank of Maharashtra site. Fee Rs 1,180 (SC/ST/PwBD Rs 118)."]]}
+}
