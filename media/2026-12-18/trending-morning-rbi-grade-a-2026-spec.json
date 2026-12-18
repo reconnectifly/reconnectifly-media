@@ -1,0 +1,15 @@
+{
+  "category": "BANK JOBS",
+  "hook": {"top": "RBI Grade A 2026", "big": "Rs 62,500", "label": "Starting basic pay a month", "sub": "40 posts | Last date 24 Dec", "telugu": "RBI ఆఫీసర్ ఉద్యోగాలు"},
+  "slides": [
+    {"kicker": "VACANCIES", "big": "40", "text": "Officer in Grade A (General), Reserve Bank of India", "note": "UR 17, OBC 10, SC 6, EWS 4, ST 3"},
+    {"kicker": "WHO CAN APPLY", "big": "55%", "text": "Any degree, or any PG with pass class", "note": "SC/ST/PwBD: 45% in graduation", "telugu": "ఏ డిగ్రీ అయినా దరఖాస్తు చేయవచ్చు"},
+    {"kicker": "AGE LIMIT", "big": "21-28", "text": "Years, as on 1 Dec 2026", "note": "Relaxation: SC/ST 5 years, OBC 3 years"},
+    {"kicker": "EXAM DATE", "big": "18 Jan", "text": "Online exam in 2027, then interview", "note": "Objective + descriptive English papers"},
+    {"kicker": "FEE", "big": "Rs 850", "text": "Plus GST for UR, OBC and EWS", "note": "SC/ST/PwBD: Rs 100 plus GST"},
+    {"kicker": "APPLY ONLY HERE", "big": "24 Dec", "text": "Last date, 6 PM. Apply only via rbi.org.in", "note": "Opportunities@RBI, Current Vacancies", "telugu": "ఏజెంట్లు అవసరం లేదు"}
+  ],
+  "question": "Will you apply? Yes or No",
+  "source": "RBI Grade A (General) 2026 advt, as reported",
+  "poster": {"headline": "RBI Grade A: 40 officer posts", "sub": "Basic Rs 62,500 | Last date 24 Dec, 6 PM", "cards": [["Eligibility", "Any degree with 55% (SC/ST/PwBD 45%) or any PG. Age 21-28 as on 1 Dec 2026."], ["Exam", "Online exam on 18 Jan 2027, then interview."], ["Apply", "Only via rbi.org.in, Opportunities@RBI. Fee Rs 850 + GST (SC/ST/PwBD Rs 100 + GST)."]]}
+}
