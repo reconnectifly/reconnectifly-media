@@ -1,0 +1,15 @@
+{
+  "category": "AI JOBS",
+  "hook": {"top": "AI Jobs in India 2026", "big": "+29%", "label": "AI/ML hiring growth in 2026", "sub": "Hyderabad grows fastest", "telugu": "AI ఉద్యోగాలకు భారీ డిమాండ్"},
+  "slides": [
+    {"kicker": "AI/ML HIRING", "big": "+29%", "text": "AI/ML hiring rose year-on-year in 2026", "note": "Naukri JobSpeak year-end report, 16 Dec"},
+    {"kicker": "SINCE 2024", "big": "+81%", "text": "AI/ML hiring growth in just two years", "note": "Overall white-collar hiring grew 5% in 2026"},
+    {"kicker": "HYDERABAD", "text": "Fastest-growing hiring city among metros, second year in a row", "telugu": "హైదరాబాద్‌లో ఉద్యోగాలు వేగంగా పెరుగుతున్నాయి"},
+    {"kicker": "AI FRESHER PAY", "big": "Rs 8.87L+", "text": "Entry AI pay: Rs 8.87 to 15.41 LPA (0-3 years)", "note": "foundit salary report, Sept 2026"},
+    {"kicker": "AI VS IT SERVICES", "text": "IT services entry pay: Rs 2.68 to 5.08 LPA", "note": "Same foundit report", "telugu": "AI స్కిల్స్ ఉంటే జీతం ఎక్కువ"},
+    {"kicker": "FRESHERS", "big": "+8%", "text": "Fresher hiring (0-3 years) grew in 2026", "note": "Up from 6% in 2025. Start building AI skills now"}
+  ],
+  "question": "Learning AI skills yet? Comment YES or NO",
+  "source": "Naukri JobSpeak (via ANI), foundit",
+  "poster": {"headline": "AI/ML hiring up 29% in 2026", "sub": "Naukri JobSpeak year-end report | Hyderabad grows fastest", "cards": [["Hiring boom", "AI/ML hiring +29% in 2026 and +81% since 2024. Overall white-collar hiring +5%."], ["Hyderabad", "Fastest-growing hiring city among metros for the second year in a row."], ["Fresher pay", "Entry AI roles: Rs 8.87 to 15.41 LPA vs IT services Rs 2.68 to 5.08 LPA (foundit)."]]}
+}
