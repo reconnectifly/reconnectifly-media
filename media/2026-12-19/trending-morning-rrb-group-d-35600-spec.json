@@ -1,0 +1,69 @@
+{
+ "category": "RAILWAY JOBS",
+ "hook": {
+  "top": "RRB Group D 2026-27",
+  "big": "35,600",
+  "label": "Level 1 railway posts approved",
+  "sub": "Notification expected soon",
+  "telugu": "రైల్వేలో భారీ ఉద్యోగాలు"
+ },
+ "slides": [
+  {
+   "kicker": "APPROVED 18 DEC",
+   "big": "15",
+   "text": "Post categories approved by the Railway Board",
+   "note": "Approval only. The detailed CEN is not out yet."
+  },
+  {
+   "kicker": "BIGGEST POSTS",
+   "big": "14,000",
+   "text": "Track Maintainer, plus 12,000 Pointsman posts",
+   "note": "Assistant S&T: 3,000. Other 12 posts share the rest."
+  },
+  {
+   "kicker": "AP & TG ZONE",
+   "big": "1,031",
+   "text": "Posts for South Central Railway (Secunderabad)",
+   "note": "As reported from the zone-wise list",
+   "telugu": "సౌత్ సెంట్రల్ రైల్వేలో 1,031 పోస్టులు"
+  },
+  {
+   "kicker": "PAY",
+   "big": "Rs 18,000",
+   "text": "Basic pay at Level 1, plus allowances",
+   "note": "7th CPC pay matrix"
+  },
+  {
+   "kicker": "WHO CAN APPLY",
+   "big": "18-33",
+   "text": "Age limit, 10th pass or ITI (last cycle)",
+   "note": "Expected. Confirm in the official CEN.",
+   "telugu": "10వ తరగతి లేదా ITI చాలు"
+  },
+  {
+   "kicker": "APPLY ONLY HERE",
+   "text": "Official site rrbapply.gov.in when the window opens",
+   "note": "No agents. Only the official fee."
+  }
+ ],
+ "question": "Track Maintainer or Pointsman? Comment one",
+ "source": "Railway Board approval, 18 Dec 2026, as reported",
+ "poster": {
+  "headline": "RRB Group D: 35,600 posts approved",
+  "sub": "Level 1 | Approved 18 Dec | CEN expected",
+  "cards": [
+   [
+    "Posts",
+    "Track Maintainer 14,000, Pointsman 12,000. SCR: 1,031 (as reported)."
+   ],
+   [
+    "Expected eligibility",
+    "10th pass or ITI, age 18-33 (last cycle)."
+   ],
+   [
+    "Apply",
+    "Only rrbapply.gov.in. No agents, official fee only."
+   ]
+  ]
+ }
+}
