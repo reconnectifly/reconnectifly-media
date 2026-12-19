@@ -1,0 +1,15 @@
+{
+ "category": "AP POLICE JOBS",
+ "hook": {"top": "AP Police SI & Constable", "big": "1,534", "label": "Police posts in Andhra Pradesh", "sub": "Last date extended: 26 Dec", "telugu": "పోలీస్ ఉద్యోగాలకు డిసెంబర్ 26 వరకు అవకాశం"},
+ "slides": [
+  {"kicker": "NEW LAST DATE", "big": "26 Dec", "text": "Online applications open till 5 PM", "note": "Earlier last date was 16 Dec. Apply on slprb.ap.gov.in", "telugu": "దరఖాస్తు గడువు పొడిగింపు"},
+  {"kicker": "AGE LIMIT", "big": "+2 years", "text": "Upper age limit raised for uniformed posts", "note": "As per the new govt order, reported 17 Dec. Check the official notice."},
+  {"kicker": "SUB-INSPECTOR POSTS", "big": "378", "text": "253 Civil SI, 116 Reserve SI, 9 SPF SI"},
+  {"kicker": "CONSTABLE-LEVEL POSTS", "big": "1,156", "text": "542 Civil PC, 285 AR PC, 158 Firemen, 171 Warders"},
+  {"kicker": "PRELIMS", "big": "31 Jan", "text": "Constable written test. SI prelims on 28 Feb 2027", "note": "As per the SLPRB press note", "telugu": "కానిస్టేబుల్ పరీక్ష జనవరి 31"},
+  {"kicker": "CONSTABLE PAY", "big": "Rs 25,220", "text": "Starting pay, scale up to Rs 80,910", "note": "As reported. Check the official notification."}
+ ],
+ "question": "SI or Constable? Comment one word",
+ "source": "SLPRB press note 26 Nov 2026; The Hans India, 17 Dec 2026",
+ "poster": {"headline": "AP Police: 1,534 posts, apply by 26 Dec", "sub": "SI 378 | Constable-level 1,156 | Till 5 PM", "cards": [["Extended", "Last date now 26 Dec, 5 PM. Upper age limit up by 2 years."], ["Prelims", "Constable 31 Jan 2027. SI 28 Feb 2027."], ["Apply", "Only slprb.ap.gov.in. No agents, official fee only."]]}
+}
