@@ -1,0 +1,61 @@
+{
+ "category": "UPSC ALERT",
+ "hook": {
+  "top": "UPSC Civil Services 2027",
+  "big": "13 Jan",
+  "label": "Notification date (UPSC calendar)",
+  "sub": "6 things to know before it drops",
+  "telugu": "IAS కల ఉందా? ఇప్పుడే సిద్ధం అవ్వండి"
+ },
+ "slides": [
+  {
+   "kicker": "APPLY WINDOW",
+   "big": "2 Feb",
+   "text": "Last date to apply, as per the UPSC calendar",
+   "note": "Window: 13 Jan to 2 Feb 2027. Apply only on upsconline.nic.in"
+  },
+  {
+   "kicker": "PRELIMS",
+   "big": "23 May",
+   "text": "Prelims on Sunday, 23 May 2027",
+   "note": "Mains from 20 August 2027",
+   "telugu": "ప్రిలిమ్స్ మే 23న"
+  },
+  {
+   "kicker": "WHO CAN APPLY",
+   "big": "21-32",
+   "text": "Age for General, with any degree",
+   "note": "OBC up to 35, SC/ST up to 37. Final-year students can apply."
+  },
+  {
+   "kicker": "ATTEMPTS",
+   "big": "6",
+   "text": "Attempts for General, 9 for OBC",
+   "note": "SC/ST: no limit till the age limit",
+   "telugu": "జనరల్ అభ్యర్థులకు 6 అవకాశాలు"
+  },
+  {
+   "kicker": "PRELIMS PATTERN",
+   "big": "33%",
+   "text": "CSAT is qualifying. GS Paper I decides the cut-off",
+   "note": "Wrong answers cost one-third mark"
+  },
+  {
+   "kicker": "FEE",
+   "big": "Rs 100",
+   "text": "Women, SC, ST and PwBD pay no fee",
+   "note": "Check the official notice on 13 Jan. No agents needed."
+  }
+ ],
+ "question": "Writing UPSC 2027? Comment YES or NEXT YEAR",
+ "source": "UPSC exam calendar 2027 (upsc.gov.in), as reported",
+ "poster": {
+  "headline": "UPSC CSE 2027: notification on 13 Jan",
+  "sub": "Apply till 2 Feb | Prelims 23 May 2027",
+  "cards": [
+   ["Who", "Any degree, age 21-32 for General (OBC 35, SC/ST 37)."],
+   ["Attempts", "General 6, OBC 9, SC/ST no limit till the age limit."],
+   ["Apply", "Only on upsconline.nic.in. Fee Rs 100, women/SC/ST/PwBD exempt."]
+  ]
+ }
+}
