@@ -1,0 +1,15 @@
+{
+  "category": "EXAM ALERT",
+  "hook": {"top": "AP DSC hall ticket out", "big": "26 Dec", "label": "CBT starts for 2,721 teacher posts", "sub": "6 things to check now", "telugu": "డీఎస్సీ హాల్ టికెట్లు వచ్చేశాయి"},
+  "slides": [
+    {"kicker": "HALL TICKET", "text": "Download now on tet2dsc.apcfss.in", "note": "Candidate Login with your User ID and password", "telugu": "హాల్ టికెట్ ఇప్పుడే డౌన్‌లోడ్ చేసుకోండి"},
+    {"kicker": "YOUR DATE", "big": "26 Dec", "text": "CBT begins. Your date and session are on your hall ticket", "note": "Exams continue into January 2027"},
+    {"kicker": "COMPETITION", "big": "1.24 lakh", "text": "Applications for 2,721 posts, as reported"},
+    {"kicker": "SGT & SA PAPER", "big": "80 + 20", "text": "160 MCQs, 80 marks, 2 hrs 30 min + APTET 20", "note": "No negative marking, as reported"},
+    {"kicker": "QUALIFYING MARKS", "big": "40%", "text": "OC/EWS. BC 35%, SC/ST/PwBD 30%", "telugu": "OC కి 40 శాతం మార్కులు అవసరం"},
+    {"kicker": "CARRY", "text": "Printed hall ticket + original photo ID", "note": "No phone, smartwatch or calculator. Reach early."}
+  ],
+  "question": "SGT or SA? Comment your post",
+  "source": "News reports, 19 Dec 2026. Official: tet2dsc.apcfss.in",
+  "poster": {"headline": "AP DSC hall tickets out: CBT from 26 Dec", "sub": "2,721 teacher posts | 1.24 lakh applications", "cards": [["Download", "tet2dsc.apcfss.in, Candidate Login. Your date and session are on the ticket."], ["Paper", "SGT & SA: 160 MCQs, 80 marks, 2 hrs 30 min + APTET 20."], ["Carry", "Printed hall ticket + original photo ID. No phone or smartwatch."]]}
+}
