@@ -1,0 +1,15 @@
+{
+  "category": "BANK JOBS",
+  "hook": {"top": "NABARD Grade A 2026", "big": "158", "label": "Assistant Manager posts", "sub": "Apply 23 Dec to 11 Jan", "telugu": "నాబార్డ్ ఆఫీసర్ ఉద్యోగాలు"},
+  "slides": [
+    {"kicker": "VACANCIES", "big": "158", "text": "Assistant Manager (Grade A) posts in NABARD", "note": "RDBS 150, Rajbhasha 4, Protocol & Security 4"},
+    {"kicker": "SALARY", "big": "Rs 44,500", "text": "Starting basic pay, about Rs 1 lakh gross a month", "note": "As per last notice, as reported"},
+    {"kicker": "WHO CAN APPLY", "big": "60%", "text": "Any degree for RDBS (General), or PG with 55%", "note": "SC/ST/PwBD: 55% in degree. Expected, as last year", "telugu": "ఏ డిగ్రీ అయినా దరఖాస్తు చేయవచ్చు"},
+    {"kicker": "AGE LIMIT", "big": "21-30", "text": "Years for RDBS and Rajbhasha posts", "note": "Protocol & Security: 25-40. Relaxation as per rules"},
+    {"kicker": "FEE", "big": "Rs 850", "text": "For UR, OBC and EWS candidates", "note": "SC/ST/PwBD: Rs 150 (expected, as last year)"},
+    {"kicker": "APPLY ONLY HERE", "big": "11 Jan", "text": "Last date. Apply only via nabard.org from 23 Dec", "note": "Detailed notice to be released", "telugu": "ఏజెంట్లు అవసరం లేదు"}
+  ],
+  "question": "Will you apply? Yes or No",
+  "source": "NABARD Grade A 2026-27 short notice, as reported",
+  "poster": {"headline": "NABARD Grade A: 158 posts", "sub": "Apply 23 Dec 2026 to 11 Jan 2027", "cards": [["Posts and pay", "158 Assistant Manager posts. Basic Rs 44,500, about Rs 1 lakh gross a month (as reported)."], ["Eligibility", "Any degree with 60% (SC/ST/PwBD 55%) or PG with 55%. Age 21-30 for RDBS. Expected, as last year."], ["Apply", "Only via nabard.org (Career Notices). No agents. Fee Rs 850 (SC/ST/PwBD Rs 150)."]]}
+}
