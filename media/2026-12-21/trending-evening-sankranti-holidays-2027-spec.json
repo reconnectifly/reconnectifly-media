@@ -1,0 +1,15 @@
+{
+  "category": "SCHOOL ALERT",
+  "hook": {"top": "Sankranti holidays 2027", "big": "7 Days", "label": "AP schools: 11 to 17 January", "sub": "AP vs TG: all dates here", "telugu": "సంక్రాంతి సెలవులు ఎప్పటి నుంచి?"},
+  "slides": [
+    {"kicker": "ANDHRA PRADESH", "big": "11-17 Jan", "text": "Sankranti holidays for AP schools", "telugu": "ఏపీ స్కూళ్లకు 7 రోజుల సెలవులు"},
+    {"kicker": "AP BONUS DAY", "big": "8 days", "text": "10 Jan is a Sunday, so 8 days off in a row", "note": "As reported"},
+    {"kicker": "TELANGANA", "big": "13-17 Jan", "text": "5-day break for schools and junior colleges", "telugu": "తెలంగాణలో 5 రోజుల సెలవులు"},
+    {"kicker": "TG: CHECK THIS", "text": "9 & 10 Jan are off, but 11 & 12 Jan are class days", "note": "Second Saturday + Sunday, as reported"},
+    {"kicker": "REOPENING", "big": "18 Jan", "text": "Schools reopen in both states on Monday"},
+    {"kicker": "TG INTER STUDENTS", "big": "18-23 Jan", "text": "Pre-final exams start right after the holidays", "note": "Practicals from 1 Feb, as reported"}
+  ],
+  "question": "AP or TG? Comment your state",
+  "source": "News reports, 8-10 Dec 2026. Follow your school's notice",
+  "poster": {"headline": "Sankranti holidays 2027: AP 7 days, TG 5 days", "sub": "Schools reopen Monday, 18 January", "cards": [["AP", "Schools off 11 to 17 Jan. With Sunday 10 Jan, 8 days in a row."], ["Telangana", "Schools & junior colleges off 13 to 17 Jan. Classes on 11 & 12 Jan."], ["After", "TG Inter pre-finals 18-23 Jan, practicals from 1 Feb (as reported)."]]}
+}
