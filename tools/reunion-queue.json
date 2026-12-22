@@ -1,5 +1,5 @@
 {
- "_note": "Take the first item with used=null whose kind differs from the previous post. Names are candidates only: check name, city, founding year and that it is still open on the web before use. Owner's own picks go at the top.",
+ "_note": "Take the first item with used=null whose kind differs from the previous post. Names are candidates only: check name, city, founding year and that it is still open on the web before use. Owner's own picks go at the top. app_name/app_year = the entry in the owner's app data (Drive: Colleges list.xlsx); app_year can be wrong, so never use it as the only source. Schools have no app_name yet.",
  "items": [
   {
    "kind": "school",
@@ -13,7 +13,9 @@
    "name": "P.R. Government College",
    "city": "Kakinada",
    "state": "Andhra Pradesh",
-   "used": null
+   "used": null,
+   "app_name": "Pithapur Rajah's Government College (Autonomous)",
+   "app_year": "1884"
   },
   {
    "kind": "school",
@@ -27,7 +29,9 @@
    "name": "JNTUA College of Engineering",
    "city": "Anantapur",
    "state": "Andhra Pradesh",
-   "used": null
+   "used": null,
+   "app_name": "JNTUA College of Engineering, Anantapur",
+   "app_year": "1946"
   },
   {
    "kind": "school",
@@ -41,7 +45,9 @@
    "name": "Nizam College",
    "city": "Hyderabad",
    "state": "Telangana",
-   "used": null
+   "used": null,
+   "app_name": "Nizam College, Basheerbagh",
+   "app_year": "1887"
   },
   {
    "kind": "school",
@@ -55,7 +61,9 @@
    "name": "Presidency College",
    "city": "Chennai",
    "state": "Tamil Nadu",
-   "used": null
+   "used": null,
+   "app_name": "PRESIDENCY COLLEGE",
+   "app_year": "1840"
   },
   {
    "kind": "school",
@@ -69,7 +77,9 @@
    "name": "Andhra University",
    "city": "Visakhapatnam",
    "state": "Andhra Pradesh",
-   "used": null
+   "used": null,
+   "app_name": "Andhra University, Visakhapatnam",
+   "app_year": "1926"
   },
   {
    "kind": "school",
@@ -83,7 +93,9 @@
    "name": "CMS College",
    "city": "Kottayam",
    "state": "Kerala",
-   "used": null
+   "used": null,
+   "app_name": "CMS College Kottayam",
+   "app_year": "1817"
   },
   {
    "kind": "school",
@@ -97,7 +109,9 @@
    "name": "Osmania University",
    "city": "Hyderabad",
    "state": "Telangana",
-   "used": null
+   "used": null,
+   "app_name": "Osmania University, Hyderabad",
+   "app_year": "1917"
   },
   {
    "kind": "school",
@@ -111,7 +125,9 @@
    "name": "Fergusson College",
    "city": "Pune",
    "state": "Maharashtra",
-   "used": null
+   "used": null,
+   "app_name": "Deccan Education Societys Fergusson College, (Arts, Science), Pune",
+   "app_year": "1885"
   },
   {
    "kind": "school",
@@ -125,7 +141,9 @@
    "name": "Hislop College",
    "city": "Nagpur",
    "state": "Maharashtra",
-   "used": null
+   "used": null,
+   "app_name": "Hislop College, Temple Road, Civil Lines, Nagpur",
+   "app_year": "1883"
   },
   {
    "kind": "school",
@@ -139,7 +157,9 @@
    "name": "Gujarat College",
    "city": "Ahmedabad",
    "state": "Gujarat",
-   "used": null
+   "used": null,
+   "app_name": "Gujarat Arts & Science College, Ellisbridge",
+   "app_year": "1860"
   },
   {
    "kind": "school",
@@ -153,7 +173,9 @@
    "name": "Ravenshaw University",
    "city": "Cuttack",
    "state": "Odisha",
-   "used": null
+   "used": null,
+   "app_name": "Ravenshaw University, Cuttak",
+   "app_year": "1868"
   },
   {
    "kind": "school",
@@ -167,7 +189,9 @@
    "name": "Maharaja's College",
    "city": "Mysuru",
    "state": "Karnataka",
-   "used": null
+   "used": null,
+   "app_name": "Maharajas college Mysore",
+   "app_year": "1837"
   },
   {
    "kind": "school",
@@ -181,7 +205,180 @@
    "name": "Cotton University",
    "city": "Guwahati",
    "state": "Assam",
-   "used": null
+   "used": null,
+   "app_name": "COTTON UNIVERSITY",
+   "app_year": "1901"
+  },
+  {
+   "kind": "college",
+   "name": "Noble College",
+   "city": "Machilipatnam",
+   "state": "Andhra Pradesh",
+   "used": null,
+   "app_name": "NOBLE COLLEGE",
+   "app_year": "1843"
+  },
+  {
+   "kind": "college",
+   "name": "St. Stephen's College",
+   "city": "Delhi",
+   "state": "Delhi",
+   "used": null,
+   "app_name": "St. Stephens's College",
+   "app_year": "1881"
+  },
+  {
+   "kind": "college",
+   "name": "Government City College",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "used": null,
+   "app_name": "Govt. City College",
+   "app_year": "1929"
+  },
+  {
+   "kind": "college",
+   "name": "Wilson College",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "used": null,
+   "app_name": "Wilson College  Chowpatty  Mumbai",
+   "app_year": "1832"
+  },
+  {
+   "kind": "college",
+   "name": "Mrs. A.V.N. College",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "used": null,
+   "app_name": "Mrs. A.V.N.  College",
+   "app_year": "1860"
+  },
+  {
+   "kind": "college",
+   "name": "Scottish Church College",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "used": null,
+   "app_name": "Scottish Church College",
+   "app_year": "1830"
+  },
+  {
+   "kind": "college",
+   "name": "Maharajah's College",
+   "city": "Vizianagaram",
+   "state": "Andhra Pradesh",
+   "used": null,
+   "app_name": "Maharajah's college (Autonomous)",
+   "app_year": "1879"
+  },
+  {
+   "kind": "college",
+   "name": "Agra College",
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "used": null,
+   "app_name": "AGRA COLLEGE, AGRA",
+   "app_year": "1823"
+  },
+  {
+   "kind": "college",
+   "name": "Andhra Christian College",
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "used": null,
+   "app_name": "Andhra Christian College, Guntur",
+   "app_year": "1885"
+  },
+  {
+   "kind": "college",
+   "name": "Patna College",
+   "city": "Patna",
+   "state": "Bihar",
+   "used": null,
+   "app_name": "Patna College",
+   "app_year": "1863"
+  },
+  {
+   "kind": "college",
+   "name": "Government Brennen College",
+   "city": "Thalassery",
+   "state": "Kerala",
+   "used": null,
+   "app_name": "Govt. Brennen College, Dharmadam,Thalassery,Kannur",
+   "app_year": "1862"
+  },
+  {
+   "kind": "college",
+   "name": "Mohindra College",
+   "city": "Patiala",
+   "state": "Punjab",
+   "used": null,
+   "app_name": "Government Mohindra College, Patiala",
+   "app_year": "1875"
+  },
+  {
+   "kind": "college",
+   "name": "Government College",
+   "city": "Anantapur",
+   "state": "Andhra Pradesh",
+   "used": null,
+   "app_name": "Government College (A), Anantapur",
+   "app_year": "1916"
+  },
+  {
+   "kind": "college",
+   "name": "St. Bede's College",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "used": null,
+   "app_name": "St. Bede's College, Shimla",
+   "app_year": "1904"
+  },
+  {
+   "kind": "college",
+   "name": "S.P. College",
+   "city": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "used": null,
+   "app_name": "Sri  Pratap  College, Srinagar",
+   "app_year": "1905"
+  },
+  {
+   "kind": "college",
+   "name": "St. Columba's College",
+   "city": "Hazaribagh",
+   "state": "Jharkhand",
+   "used": null,
+   "app_name": "ST. COLUMBA'S COLLEGE, HAZARIBAG",
+   "app_year": "1899"
+  },
+  {
+   "kind": "college",
+   "name": "St. Edmund's College",
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "used": null,
+   "app_name": "St. Edmund's College",
+   "app_year": "1923"
+  },
+  {
+   "kind": "college",
+   "name": "M.B.B. College",
+   "city": "Agartala",
+   "state": "Tripura",
+   "used": null,
+   "app_name": "Maharaja Bir Bikram College",
+   "app_year": "1947"
+  },
+  {
+   "kind": "college",
+   "name": "D.M. College of Science",
+   "city": "Imphal",
+   "state": "Manipur",
+   "used": null,
+   "app_name": "D.M. College of  Science",
+   "app_year": "1946"
   }
  ]
 }
