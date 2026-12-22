@@ -1,0 +1,187 @@
+{
+ "_note": "Take the first item with used=null whose kind differs from the previous post. Names are candidates only: check name, city, founding year and that it is still open on the web before use. Owner's own picks go at the top.",
+ "items": [
+  {
+   "kind": "school",
+   "name": "V.R. High School",
+   "city": "Nellore",
+   "state": "Andhra Pradesh",
+   "used": "2026-12-22"
+  },
+  {
+   "kind": "college",
+   "name": "P.R. Government College",
+   "city": "Kakinada",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "St. George's Grammar School",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "JNTUA College of Engineering",
+   "city": "Anantapur",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Hindu Higher Secondary School",
+   "city": "Triplicane, Chennai",
+   "state": "Tamil Nadu",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Nizam College",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "CBM High School",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Presidency College",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Bishop Cotton Boys' School",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Andhra University",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "All Saints High School",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "CMS College",
+   "city": "Kottayam",
+   "state": "Kerala",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "St Aloysius' Anglo-Indian High School",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Osmania University",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Hindu School",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Fergusson College",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Mission High School",
+   "city": "Narsapur",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Hislop College",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "La Martiniere College",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Gujarat College",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Mahbub College High School",
+   "city": "Secunderabad",
+   "state": "Telangana",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Ravenshaw University",
+   "city": "Cuttack",
+   "state": "Odisha",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Patna Collegiate School",
+   "city": "Patna",
+   "state": "Bihar",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Maharaja's College",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "used": null
+  },
+  {
+   "kind": "school",
+   "name": "Bishop Cotton School",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Cotton University",
+   "city": "Guwahati",
+   "state": "Assam",
+   "used": null
+  }
+ ]
+}

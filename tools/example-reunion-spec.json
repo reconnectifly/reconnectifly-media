@@ -1,0 +1,11 @@
+{
+  "kind": "school",
+  "name": "V.R. High School",
+  "place": "Nellore, Andhra Pradesh",
+  "since": "1875",
+  "hook_te": "ఈ స్కూల్లో చదివారా?",
+  "fact": {"big": "152", "text": "students, when the school began in 1875", "note": "How many from your batch do you still meet?"},
+  "memory": ["Same bench.", "Same gang.", "Same bell."],
+  "gap_te": "పాత స్నేహితులను మళ్ళీ కలుద్దాం",
+  "source": "The Hans India, Deccan Chronicle"
+}
