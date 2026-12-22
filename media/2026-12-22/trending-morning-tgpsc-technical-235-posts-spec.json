@@ -1,0 +1,70 @@
+{
+ "category": "TG GOVT JOBS",
+ "hook": {
+  "top": "TGPSC for ITI holders",
+  "big": "235",
+  "label": "technical posts in Telangana",
+  "sub": "Apply 23 Dec to 20 Jan",
+  "telugu": "ITI చేసిన వారికి ప్రభుత్వ ఉద్యోగాలు"
+ },
+ "slides": [
+  {
+   "kicker": "VACANCIES",
+   "big": "235",
+   "text": "Technical Assistant, Surveyor, Draughtsman, Tracer and more",
+   "note": "Notification 08/2026. 187 are Technical Assistant posts"
+  },
+  {
+   "kicker": "WHO CAN APPLY",
+   "big": "ITI",
+   "text": "Draughtsman (Civil) trade for most posts",
+   "note": "Some posts take a Civil diploma. Check your post in the notice",
+   "telugu": "ITI డ్రాఫ్ట్స్‌మన్ సివిల్ ఉంటే చాలు"
+  },
+  {
+   "kicker": "PAY SCALE",
+   "big": "Rs 26,410",
+   "text": "Starting scale for Technical Assistant",
+   "note": "Surveyor and Draughtsman: Rs 32,810 - 96,890"
+  },
+  {
+   "kicker": "AGE LIMIT",
+   "big": "18-44",
+   "text": "Years as on 1 July 2026",
+   "note": "SC/ST/BC/EWS: +5 years. PwD: +10 years"
+  },
+  {
+   "kicker": "FEE",
+   "big": "Rs 1,000",
+   "text": "Application fee for OC and BC",
+   "note": "SC/ST/PwD: Rs 500. Rs 80 exam fee, unemployed exempt"
+  },
+  {
+   "kicker": "APPLY ONLY HERE",
+   "big": "20 Jan",
+   "text": "Last date, 5 PM. Apply only on tgpsc.gov.in",
+   "note": "OTR first. Exam tentatively April 2027",
+   "telugu": "ఏజెంట్లు అవసరం లేదు"
+  }
+ ],
+ "question": "Which post will you apply for?",
+ "source": "TGPSC Notification 08/G/MS/2026 (21 Dec 2026), tgpsc.gov.in",
+ "poster": {
+  "headline": "TGPSC: 235 posts for ITI holders",
+  "sub": "Apply online 23 Dec 2026 to 20 Jan 2027, 5 PM",
+  "cards": [
+   [
+    "Posts and pay",
+    "187 Technical Assistant (Rs 26,410 - 78,820), plus Surveyor, Draughtsman, Tracer, Assistant Driller."
+   ],
+   [
+    "Eligibility",
+    "ITI Draughtsman (Civil) for most posts. Age 18-44 as on 1 July 2026, relaxation as per rules."
+   ],
+   [
+    "Apply",
+    "Only on tgpsc.gov.in after OTR. No agents. Fee Rs 1,000 + Rs 80 (SC/ST/PwD Rs 500)."
+   ]
+  ]
+ }
+}
