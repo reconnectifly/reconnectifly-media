@@ -181,7 +181,7 @@ def thumb(sp, scenes, path):
     im = R.background(w, h).convert('RGBA'); y0 = int(src.shape[0] * .40)
     pic = src[y0:y0 + int(src.shape[1] * h / 760)]
     im.paste(Image.fromarray(cv2.resize(pic, (760, h), interpolation=cv2.INTER_AREA)), (w - 760, 0))
-    g = np.zeros((h, w, 4), np.uint8); g[..., :3] = np.asarray(im)[:, :1, :3]; x = np.arange(w)
+    g = np.zeros((h, w, 4), np.uint8); g[..., :3] = np.asarray(im)[:, 510:511, :3]; x = np.arange(w)
     g[..., 3] = (np.clip(1 - (x - 520) / 260, 0, 1) * 255).astype(np.uint8); g[:, :520, 3] = 0
     im.alpha_composite(Image.fromarray(g, 'RGBA')); d = ImageDraw.Draw(im)
     im.alpha_composite(logo(180), (50, 36)); y = 190
