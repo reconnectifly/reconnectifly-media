@@ -10,12 +10,12 @@
   },
   {
    "kind": "college",
-   "name": "P.R. Government College",
-   "city": "Kakinada",
-   "state": "Andhra Pradesh",
+   "name": "Presidency College",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
    "used": null,
-   "app_name": "Pithapur Rajah's Government College (Autonomous)",
-   "app_year": "1884"
+   "app_name": "PRESIDENCY COLLEGE",
+   "app_year": "1840"
   },
   {
    "kind": "school",
@@ -26,18 +26,66 @@
   },
   {
    "kind": "college",
-   "name": "JNTUA College of Engineering",
-   "city": "Anantapur",
-   "state": "Andhra Pradesh",
+   "name": "Fergusson College",
+   "city": "Pune",
+   "state": "Maharashtra",
    "used": null,
-   "app_name": "JNTUA College of Engineering, Anantapur",
-   "app_year": "1946"
+   "app_name": "Deccan Education Societys Fergusson College, (Arts, Science), Pune",
+   "app_year": "1885"
   },
   {
    "kind": "school",
-   "name": "Hindu Higher Secondary School",
-   "city": "Triplicane, Chennai",
-   "state": "Tamil Nadu",
+   "name": "CBM High School",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "CMS College",
+   "city": "Kottayam",
+   "state": "Kerala",
+   "used": null,
+   "app_name": "CMS College Kottayam",
+   "app_year": "1817"
+  },
+  {
+   "kind": "school",
+   "name": "All Saints High School",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "Maharaja's College",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "used": null,
+   "app_name": "Maharajas college Mysore",
+   "app_year": "1837"
+  },
+  {
+   "kind": "school",
+   "name": "La Martiniere College",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "used": null
+  },
+  {
+   "kind": "college",
+   "name": "P.R. Government College",
+   "city": "Kakinada",
+   "state": "Andhra Pradesh",
+   "used": null,
+   "app_name": "Pithapur Rajah's Government College (Autonomous)",
+   "app_year": "1884"
+  },
+  {
+   "kind": "school",
+   "name": "Hindu School",
+   "city": "Kolkata",
+   "state": "West Bengal",
    "used": null
   },
   {
@@ -51,19 +99,19 @@
   },
   {
    "kind": "school",
-   "name": "CBM High School",
-   "city": "Visakhapatnam",
-   "state": "Andhra Pradesh",
+   "name": "Hindu Higher Secondary School",
+   "city": "Triplicane, Chennai",
+   "state": "Tamil Nadu",
    "used": null
   },
   {
    "kind": "college",
-   "name": "Presidency College",
-   "city": "Chennai",
-   "state": "Tamil Nadu",
+   "name": "JNTUA College of Engineering",
+   "city": "Anantapur",
+   "state": "Andhra Pradesh",
    "used": null,
-   "app_name": "PRESIDENCY COLLEGE",
-   "app_year": "1840"
+   "app_name": "JNTUA College of Engineering, Anantapur",
+   "app_year": "1946"
   },
   {
    "kind": "school",
@@ -83,22 +131,6 @@
   },
   {
    "kind": "school",
-   "name": "All Saints High School",
-   "city": "Hyderabad",
-   "state": "Telangana",
-   "used": null
-  },
-  {
-   "kind": "college",
-   "name": "CMS College",
-   "city": "Kottayam",
-   "state": "Kerala",
-   "used": null,
-   "app_name": "CMS College Kottayam",
-   "app_year": "1817"
-  },
-  {
-   "kind": "school",
    "name": "St Aloysius' Anglo-Indian High School",
    "city": "Visakhapatnam",
    "state": "Andhra Pradesh",
@@ -115,22 +147,6 @@
   },
   {
    "kind": "school",
-   "name": "Hindu School",
-   "city": "Kolkata",
-   "state": "West Bengal",
-   "used": null
-  },
-  {
-   "kind": "college",
-   "name": "Fergusson College",
-   "city": "Pune",
-   "state": "Maharashtra",
-   "used": null,
-   "app_name": "Deccan Education Societys Fergusson College, (Arts, Science), Pune",
-   "app_year": "1885"
-  },
-  {
-   "kind": "school",
    "name": "Mission High School",
    "city": "Narsapur",
    "state": "Andhra Pradesh",
@@ -144,13 +160,6 @@
    "used": null,
    "app_name": "Hislop College, Temple Road, Civil Lines, Nagpur",
    "app_year": "1883"
-  },
-  {
-   "kind": "school",
-   "name": "La Martiniere College",
-   "city": "Lucknow",
-   "state": "Uttar Pradesh",
-   "used": null
   },
   {
    "kind": "college",
@@ -183,15 +192,6 @@
    "city": "Patna",
    "state": "Bihar",
    "used": null
-  },
-  {
-   "kind": "college",
-   "name": "Maharaja's College",
-   "city": "Mysuru",
-   "state": "Karnataka",
-   "used": null,
-   "app_name": "Maharajas college Mysore",
-   "app_year": "1837"
   },
   {
    "kind": "school",
