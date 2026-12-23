@@ -1,0 +1,61 @@
+{
+ "category": "AP EXAM ALERT",
+ "hook": {
+  "top": "APPSC Group 1 Prelims",
+  "big": "24 Jan",
+  "label": "screening test for 166 posts",
+  "sub": "32 days left: 6 things to know",
+  "telugu": "గ్రూప్ 1 ప్రిలిమ్స్‌కు 32 రోజులే"
+ },
+ "slides": [
+  {
+   "kicker": "VACANCIES",
+   "big": "166",
+   "text": "Group 1 posts, including 12 Deputy Collector and 36 DSP",
+   "note": "Notification 07/2026. Applications closed on 9 Nov"
+  },
+  {
+   "kicker": "EXAM DAY",
+   "big": "24 Jan",
+   "text": "Offline OMR screening test, two papers on one day",
+   "note": "Paper 1 General Studies. Paper 2 General Aptitude"
+  },
+  {
+   "kicker": "PATTERN",
+   "big": "120 Qs",
+   "text": "In each paper, 120 marks, 120 minutes",
+   "note": "One third of a mark cut for each wrong answer",
+   "telugu": "నెగటివ్ మార్కింగ్ ఉంది, జాగ్రత్త"
+  },
+  {
+   "kicker": "MAINS CUT",
+   "big": "1:50",
+   "text": "Only 50 candidates per post move to Mains",
+   "note": "About 8,300 for 166 posts. Prelims marks not in final merit"
+  },
+  {
+   "kicker": "PAY SCALE",
+   "big": "Rs 61,960",
+   "text": "Starting scale for Deputy Collector",
+   "note": "Scale Rs 61,960 - 1,51,370, plus allowances"
+  },
+  {
+   "kicker": "HALL TICKET",
+   "big": "Soon",
+   "text": "Date not announced yet. Download only on psc.ap.gov.in",
+   "note": "Free download. No agents needed",
+   "telugu": "హాల్ టికెట్ కోసం వెబ్‌సైట్ చూస్తూ ఉండండి"
+  }
+ ],
+ "question": "Are you writing Group 1 prelims?",
+ "source": "APPSC Notification 07/2026, psc.ap.gov.in",
+ "poster": {
+  "headline": "APPSC Group 1 Prelims on 24 Jan 2027",
+  "sub": "Screening test for 166 posts. 32 days to go",
+  "cards": [
+   ["Posts and pay", "166 posts incl. 12 Deputy Collector, 36 DSP. Deputy Collector scale Rs 61,960 - 1,51,370."],
+   ["Exam pattern", "Offline OMR. 2 papers, 120 Qs, 120 marks, 120 min each. 1/3 negative marking. 1:50 to Mains."],
+   ["Hall ticket", "Date not announced yet. Download only on psc.ap.gov.in. No agents needed."]
+  ]
+ }
+}
