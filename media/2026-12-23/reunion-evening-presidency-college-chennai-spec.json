@@ -1,0 +1,10 @@
+{
+  "kind": "college",
+  "name": "Presidency College",
+  "name_size": 90,
+  "place": "Chennai, Tamil Nadu",
+  "since": "1840",
+  "fact": {"big": "1870", "text": "the year it moved to its building facing Marina Beach", "note": "Remember the sea breeze after class?"},
+  "memory": ["Same canteen tea.", "Same last bench.", "Same beach walk."],
+  "source": "pcc.ac.in, DT Next, Wikipedia"
+}
