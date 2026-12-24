@@ -1,0 +1,70 @@
+{
+ "category": "RAILWAY APPRENTICE",
+ "hook": {
+  "top": "Western Railway for ITI",
+  "big": "6,473",
+  "label": "apprentice seats, no written exam",
+  "sub": "Apply 24 Dec to 23 Jan",
+  "telugu": "రాత పరీక్ష లేదు, మార్కులతోనే ఎంపిక"
+ },
+ "slides": [
+  {
+   "kicker": "SEATS",
+   "big": "6,473",
+   "text": "Act Apprentice seats across Western Railway units, 2026-27",
+   "note": "Notification RRC/WR/02/2026. Seats are provisional"
+  },
+  {
+   "kicker": "WHO CAN APPLY",
+   "big": "10th + ITI",
+   "text": "10th with 50% marks plus ITI in the trade",
+   "note": "Fitter, Electrician, Welder, COPA and more. 20 trades",
+   "telugu": "10వ తరగతి, ITI ఉంటే చాలు"
+  },
+  {
+   "kicker": "SELECTION",
+   "big": "Merit",
+   "text": "Average of 10th and ITI marks. No exam, no interview",
+   "note": "Then document verification and medical"
+  },
+  {
+   "kicker": "AGE LIMIT",
+   "big": "15-24",
+   "text": "Below 24 years as on 23 January 2027",
+   "note": "SC/ST +5, OBC +3, PwBD +10 years"
+  },
+  {
+   "kicker": "FEE",
+   "big": "Rs 100",
+   "text": "For General, OBC and EWS candidates",
+   "note": "SC, ST, PwBD and women: no fee"
+  },
+  {
+   "kicker": "APPLY ONLY HERE",
+   "big": "23 Jan",
+   "text": "Last date, 5 PM. Apply only on rrc-wr.com",
+   "note": "No agents. Pay only the official fee",
+   "telugu": "ఏజెంట్లు అవసరం లేదు"
+  }
+ ],
+ "question": "Which ITI trade did you study?",
+ "source": "RRC Western Railway Notification RRC/WR/02/2026 (23 Dec 2026), rrc-wr.com",
+ "poster": {
+  "headline": "Railway: 6,473 apprentice seats",
+  "sub": "Apply online 24 Dec 2026 to 23 Jan 2027, 5 PM",
+  "cards": [
+   [
+    "Who can apply",
+    "10th with 50% plus ITI in the trade. Age below 24 as on 23 Jan 2027."
+   ],
+   [
+    "Selection",
+    "Merit on average of 10th and ITI marks. No written exam, no interview."
+   ],
+   [
+    "Apply",
+    "Only on rrc-wr.com. No agents. Fee Rs 100 (SC/ST/PwBD/women nil)."
+   ]
+  ]
+ }
+}
