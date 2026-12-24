@@ -1,0 +1,12 @@
+{
+  "kind": "school",
+  "name": "St. George's Grammar School",
+  "name_size": 76,
+  "place": "Abids, Hyderabad, Telangana",
+  "since": "1834",
+  "hook_te": "ఈ స్కూల్లో చదివారా?",
+  "fact": {"big": "190", "text": "years, celebrated by students and alumni in Nov 2024", "note": "Which batch were you in?"},
+  "memory": ["Same assembly.", "Same lunch box.", "Same last bell."],
+  "gap_te": "మీ స్కూల్ స్నేహితులు ఎక్కడ ఉన్నారు?",
+  "source": "Deccan Chronicle, Wikipedia"
+}
