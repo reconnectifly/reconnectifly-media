@@ -1,0 +1,10 @@
+{
+  "kind": "college",
+  "name": "Fergusson College",
+  "name_size": 90,
+  "place": "F.C. Road, Pune, Maharashtra",
+  "since": "1885",
+  "fact": {"big": "1902", "text": "the year its 2-acre botanical garden on campus began", "note": "Which batch were you in?"},
+  "memory": ["Same canteen chai.", "Same FC Road walk.", "Same exam nerves."],
+  "source": "fergusson.edu, Wikipedia"
+}
