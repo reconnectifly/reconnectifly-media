@@ -1,0 +1,29 @@
+{
+ "category": "PSU JOBS",
+ "hook": {
+  "top": "Oriental Insurance AO 2026",
+  "big": "596",
+  "label": "Administrative Officer posts",
+  "sub": "Apply 29 Dec to 12 Jan",
+  "telugu": "ఇన్సూరెన్స్ ఆఫీసర్ ఉద్యోగాలు"
+ },
+ "slides": [
+  {"kicker": "POSTS", "big": "596", "text": "Administrative Officer (Scale I) posts, including backlog", "note": "Short notice released 23 Dec 2026"},
+  {"kicker": "SPLIT", "big": "200", "text": "Generalist posts. 396 more for Specialists", "note": "Discipline-wise split in the detailed notification", "telugu": "డిగ్రీ ఉన్నవారికి మంచి అవకాశం"},
+  {"kicker": "FORM OPENS", "big": "29 Dec", "text": "Detailed notification and online form, 6:30 PM", "note": "Only on orientalinsurance.org.in. No agents"},
+  {"kicker": "LAST DATE", "big": "12 Jan", "text": "Last date to apply and pay the fee", "telugu": "జనవరి 12 లోపు దరఖాస్తు చేయండి"},
+  {"kicker": "EXAM DATES", "big": "25 Jan", "text": "Prelims, tentative. Mains on 7 March", "note": "Then interview"},
+  {"kicker": "PAY", "big": "Rs 50,925", "text": "Basic pay in the previous AO cycle", "note": "2026 pay details in the full notification"}
+ ],
+ "question": "Generalist or Specialist, which will you apply for?",
+ "source": "OICL short notice (23 Dec 2026), orientalinsurance.org.in",
+ "poster": {
+  "headline": "Oriental Insurance: 596 AO posts",
+  "sub": "Apply online 29 Dec 2026 to 12 Jan 2027",
+  "cards": [
+   ["Posts", "596 Administrative Officer (Scale I): 200 Generalist, 396 Specialist."],
+   ["Dates", "Form opens 29 Dec, 6:30 PM. Last date 12 Jan. Prelims 25 Jan (tentative)."],
+   ["Apply", "Only on orientalinsurance.org.in. No agents. Pay only the official fee."]
+  ]
+ }
+}
