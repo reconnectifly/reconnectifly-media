@@ -1,0 +1,12 @@
+{
+  "kind": "school",
+  "name": "All Saints High School",
+  "name_size": 80,
+  "place": "Abids, Hyderabad, Telangana",
+  "since": "1855",
+  "hook_te": "ఈ స్కూల్లో చదివారా?",
+  "fact": {"big": "171", "text": "years of classes since the school began in 1855", "note": "Who shared your tiffin every day?"},
+  "memory": ["Same school bus.", "Same PT period.", "Same tiffin box."],
+  "gap_te": "చిన్ననాటి స్నేహితులను మళ్ళీ వెతుకుదాం",
+  "source": "allsaintshyd.edu.in, Telangana Today"
+}
