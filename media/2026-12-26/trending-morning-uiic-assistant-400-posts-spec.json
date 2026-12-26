@@ -1,0 +1,29 @@
+{
+ "category": "PSU JOBS",
+ "hook": {
+  "top": "UIIC Assistant 2026",
+  "big": "400",
+  "label": "Assistant posts, any degree",
+  "sub": "Apply 26 Dec to 14 Jan",
+  "telugu": "డిగ్రీ ఉంటే చాలు, ఇన్సూరెన్స్ ఉద్యోగాలు"
+ },
+ "slides": [
+  {"kicker": "POSTS", "big": "400", "text": "Assistant posts at United India Insurance", "note": "Notification dated 24 Dec 2026"},
+  {"kicker": "AP + TELANGANA", "big": "27", "text": "Posts: 11 in AP and 16 in Telangana", "note": "Apply for one state only", "telugu": "తెలుగు చదవడం, రాయడం వచ్చి ఉండాలి"},
+  {"kicker": "ELIGIBILITY", "big": "Degree", "text": "Any discipline, completed by 30 Nov 2026", "note": "Must read, write and speak the state's language"},
+  {"kicker": "AGE", "big": "21-30", "text": "Years, as on 30 Nov 2026", "note": "Relaxation: SC/ST 5 years, OBC 3 years"},
+  {"kicker": "LAST DATE", "big": "14 Jan", "text": "Last date to apply and pay the fee", "note": "Fee Rs 1,000 + GST. SC/ST/PwBD Rs 250 + GST", "telugu": "జనవరి 14 లోపు దరఖాస్తు చేయండి"},
+  {"kicker": "PAY", "big": "Rs 36,290", "text": "Basic pay. About Rs 50,000 a month gross in a metro", "note": "Prelims 20 Feb 2027 (tentative)"}
+ ],
+ "question": "Which state will you apply from?",
+ "source": "UIIC notification (24 Dec 2026), uiic.co.in",
+ "poster": {
+  "headline": "UIIC: 400 Assistant posts",
+  "sub": "Any degree. Apply online 26 Dec 2026 to 14 Jan 2027",
+  "cards": [
+   ["Posts", "400 Assistant posts. AP 11, Telangana 16. Apply for one state; know its language."],
+   ["Who", "Any degree by 30 Nov 2026. Age 21-30. Basic pay Rs 36,290. Prelims 20 Feb (tentative)."],
+   ["Apply", "Only via uiic.co.in. No agents. Pay only the official fee."]
+  ]
+ }
+}
