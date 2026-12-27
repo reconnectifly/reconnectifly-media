@@ -1,0 +1,61 @@
+{
+ "category": "AP EXAM ALERT",
+ "hook": {
+  "top": "APPSC Group 2 Prelims",
+  "big": "21 Feb",
+  "label": "screening test for 720 posts",
+  "sub": "56 days left: 6 things to know",
+  "telugu": "గ్రూప్ 2 స్క్రీనింగ్ టెస్ట్‌కు 56 రోజులే"
+ },
+ "slides": [
+  {
+   "kicker": "VACANCIES",
+   "big": "720",
+   "text": "Group 2 posts: 471 executive, 249 non-executive",
+   "note": "Notification 37/2026. Applications closed on 21 Dec"
+  },
+  {
+   "kicker": "TOP POST",
+   "big": "203",
+   "text": "Deputy Tahsildar posts, plus 176 Deputy MPDO",
+   "note": "Also ASO, Senior Accountant, GST and Excise SI posts",
+   "telugu": "డిప్యూటీ తహసీల్దార్ పోస్టులే ఎక్కువ"
+  },
+  {
+   "kicker": "EXAM DAY",
+   "big": "Sunday",
+   "text": "21 Feb 2027, offline OMR screening test",
+   "note": "Mains is computer-based. Date to be announced"
+  },
+  {
+   "kicker": "PATTERN",
+   "big": "150 Qs",
+   "text": "150 marks in 150 minutes, one paper",
+   "note": "One third of a mark cut for each wrong answer",
+   "telugu": "నెగటివ్ మార్కింగ్ ఉంది, జాగ్రత్త"
+  },
+  {
+   "kicker": "SUBJECTS",
+   "big": "5 x 30",
+   "text": "History, Geography, Society, Current Affairs, Mental Ability",
+   "note": "30 marks each. Current affairs includes AP"
+  },
+  {
+   "kicker": "HALL TICKET",
+   "big": "Soon",
+   "text": "Date not announced yet. Download only on psc.ap.gov.in",
+   "note": "Free download. No agents needed"
+  }
+ ],
+ "question": "Are you writing Group 2 prelims?",
+ "source": "APPSC Notification 37/2026, psc.ap.gov.in",
+ "poster": {
+  "headline": "APPSC Group 2 Prelims on 21 Feb 2027",
+  "sub": "Screening test for 720 posts. 56 days to go",
+  "cards": [
+   ["Posts", "720 posts: 471 executive, 249 non-executive. 203 Deputy Tahsildar, 176 Deputy MPDO."],
+   ["Exam pattern", "Offline OMR. 150 Qs, 150 marks, 150 min. 5 subjects x 30 marks. 1/3 negative marking."],
+   ["Hall ticket", "Date not announced yet. Download only on psc.ap.gov.in. No agents needed."]
+  ]
+ }
+}
