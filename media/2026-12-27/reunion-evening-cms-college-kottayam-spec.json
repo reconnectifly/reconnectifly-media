@@ -1,0 +1,9 @@
+{
+  "kind": "college",
+  "name": "CMS College",
+  "place": "Kottayam, Kerala",
+  "since": "1817",
+  "fact": {"big": "16", "text": "acres of land were granted to help start the college", "note": "Which batch were you in?"},
+  "memory": ["Same canteen chai.", "Same last bench.", "Same college bus."],
+  "source": "cmscollege.ac.in, Deccan Chronicle"
+}
