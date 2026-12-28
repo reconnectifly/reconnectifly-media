@@ -1,0 +1,10 @@
+{
+  "kind": "school",
+  "name": "La Martiniere College",
+  "name_size": 80,
+  "place": "Lucknow, Uttar Pradesh",
+  "since": "1845",
+  "fact": {"big": "181", "text": "years since the school opened in 1845, as its founder's will asked", "note": "Who sat next to you in class?"},
+  "memory": ["Same window seat.", "Same morning bell.", "Same lunch box."],
+  "source": "Incredible India (Govt of India), Wikipedia"
+}
