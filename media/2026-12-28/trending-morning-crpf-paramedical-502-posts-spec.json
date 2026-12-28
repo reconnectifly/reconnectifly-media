@@ -1,0 +1,29 @@
+{
+ "category": "CENTRAL JOBS",
+ "hook": {
+  "top": "CRPF Paramedical 2027",
+  "big": "502",
+  "label": "posts, from 10th pass to nurses",
+  "sub": "Apply 1 Jan to 30 Jan",
+  "telugu": "CRPF లో 502 ఉద్యోగాలు, జనవరి 1 నుంచి దరఖాస్తు"
+ },
+ "slides": [
+  {"kicker": "POSTS", "big": "502", "text": "Group B and C paramedical posts in CRPF", "note": "18 post types. Tentative, may change"},
+  {"kicker": "BIGGEST", "big": "118", "text": "Sub-Inspector (Staff Nurse) posts", "note": "Needs GNM diploma and nursing council registration"},
+  {"kicker": "10TH PASS TOO", "big": "141", "text": "Constable posts: Safai, Kitchen, Ward Boy/Girl, Dhobi", "note": "Class 10 plus trade conditions", "telugu": "10వ తరగతి పాసైన వారికీ అవకాశం"},
+  {"kicker": "PAY", "big": "Rs 35,400", "text": "SI starting basic, Level 6. Constable Rs 21,700", "note": "7th Pay Commission levels, as reported"},
+  {"kicker": "WOMEN APPLY FREE", "big": "Rs 0", "text": "Fee for women, SC/ST and ex-servicemen", "note": "Others: Rs 200 (Group B), Rs 100 (Group C)", "telugu": "మహిళలకు ఫీజు లేదు"},
+  {"kicker": "APPLY ONLY HERE", "big": "30 Jan", "text": "Last date. Apply only on rect.crpf.gov.in", "note": "Opens 1 Jan 2027. No agents needed"}
+ ],
+ "question": "Which post will you apply for?",
+ "source": "CRPF notice (17 Dec 2026), as reported; rect.crpf.gov.in",
+ "poster": {
+  "headline": "CRPF Paramedical: 502 posts",
+  "sub": "Apply online 1 Jan to 30 Jan 2027",
+  "cards": [
+   ["Posts", "118 SI Staff Nurse, 141 Constable (10th pass + trade), plus ASI and Head Constable technicians."],
+   ["Pay and fee", "SI basic Rs 35,400, Constable Rs 21,700. Women, SC/ST, ex-servicemen pay no fee."],
+   ["Apply", "Only via rect.crpf.gov.in from 1 Jan. No agents. Pay only the official fee."]
+  ]
+ }
+}
