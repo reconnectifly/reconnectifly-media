@@ -1,0 +1,29 @@
+{
+ "category": "RAILWAY JOBS",
+ "hook": {
+  "top": "RRB Group D 2026-27",
+  "big": "35,600",
+  "label": "Level 1 railway posts",
+  "sub": "Apply from 5 Jan (tentative)",
+  "telugu": "రైల్వేలో 35,600 ఉద్యోగాలు, జనవరి 5 నుంచి దరఖాస్తు"
+ },
+ "slides": [
+  {"kicker": "SHORT NOTICE OUT", "big": "CEN 10/2026", "text": "Indicative notice for Group D, as reported 28 Dec", "note": "Detailed notification expected soon"},
+  {"kicker": "BIGGEST POSTS", "big": "14,000", "text": "Track Maintainer. Plus 12,000 Pointsman posts", "note": "15 categories in all, approx. numbers"},
+  {"kicker": "APPLY WINDOW", "big": "3 Feb", "text": "Apply 5 Jan to 3 Feb 2027", "note": "Tentative. Confirm in the detailed CEN", "telugu": "ఫిబ్రవరి 3 వరకు దరఖాస్తు"},
+  {"kicker": "PAY", "big": "Rs 18,000", "text": "Starting basic pay, Level 1, 7th CPC", "note": "Plus allowances as per Railway rules"},
+  {"kicker": "WHO CAN APPLY", "big": "10th / ITI", "text": "Class 10, ITI or NAC, depending on the post", "note": "As in past drives. Final rules in the CEN", "telugu": "10వ తరగతి, ITI వారికి అవకాశం"},
+  {"kicker": "APPLY ONLY HERE", "big": "No agents", "text": "Apply only on rrbapply.gov.in", "note": "Pay only the official fee"}
+ ],
+ "question": "Which post will you apply for?",
+ "source": "RRB CEN 10/2026 indicative notice, as reported 28 Dec 2026",
+ "poster": {
+  "headline": "RRB Group D: 35,600 posts",
+  "sub": "Apply 5 Jan to 3 Feb 2027 (tentative)",
+  "cards": [
+   ["Posts", "14,000 Track Maintainer, 12,000 Pointsman, 3,000 Asst S&T and more. 15 categories."],
+   ["Pay and eligibility", "Level 1, starting basic Rs 18,000. Class 10, ITI or NAC as per post."],
+   ["Apply", "Only on rrbapply.gov.in once the CEN is out. No agents. Pay only the official fee."]
+  ]
+ }
+}
