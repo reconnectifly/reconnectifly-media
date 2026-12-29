@@ -1,0 +1,18 @@
+{
+  "kind": "college",
+  "name": "Maharaja's College",
+  "name_size": 86,
+  "place": "Mysuru, Karnataka",
+  "since": "1833",
+  "fact": {
+    "big": "1916",
+    "text": "the new University of Mysore first worked from this college",
+    "note": "Its roots: an 1833 school, a college from 1879"
+  },
+  "memory": [
+    "Same canteen.",
+    "Same gang.",
+    "Same bus."
+  ],
+  "source": "Deccan Herald, Wikipedia"
+}

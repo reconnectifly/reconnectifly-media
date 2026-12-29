@@ -63,9 +63,10 @@
    "name": "Maharaja's College",
    "city": "Mysuru",
    "state": "Karnataka",
-   "used": null,
+   "used": "2026-12-29",
    "app_name": "Maharajas college Mysore",
-   "app_year": "1837"
+   "app_year": "1837",
+   "note": "Roots: 1833 school; college 1879; University of Mysore first worked from it in 1916 (Deccan Herald 2016, Wikipedia). App lists 1837."
   },
   {
    "kind": "school",
