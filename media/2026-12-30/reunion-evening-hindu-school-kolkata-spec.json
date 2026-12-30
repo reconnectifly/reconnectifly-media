@@ -1,0 +1,17 @@
+{
+  "kind": "school",
+  "name": "Hindu School",
+  "place": "Kolkata, West Bengal",
+  "since": "1817",
+  "fact": {
+    "big": "20",
+    "text": "students on its very first day, 20 January 1817",
+    "note": "Who was your first friend in class?"
+  },
+  "memory": [
+    "Same old bench.",
+    "Same chalk dust.",
+    "Same tiffin break."
+  ],
+  "source": "Govt of West Bengal school portal, Wikipedia"
+}

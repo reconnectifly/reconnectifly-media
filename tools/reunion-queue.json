@@ -90,7 +90,8 @@
    "name": "Hindu School",
    "city": "Kolkata",
    "state": "West Bengal",
-   "used": null
+   "used": "2026-12-30",
+   "note": "Opened 20 Jan 1817 with 20 students (Banglar Shiksha govt portal, Wikipedia); split from Hindu College 1854/1855 (sources differ)"
   },
   {
    "kind": "college",
