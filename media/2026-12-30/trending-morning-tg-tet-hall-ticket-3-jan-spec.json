@@ -1,0 +1,15 @@
+{
+  "category": "EXAM ALERT",
+  "hook": {"top": "TG TET hall ticket out", "big": "3 Jan", "label": "CBT starts for 1.13 lakh candidates", "sub": "6 things to check now", "telugu": "టెట్ హాల్ టికెట్లు వచ్చేశాయి"},
+  "slides": [
+    {"kicker": "HALL TICKET", "text": "Download now on tgtet.aptonline.in", "note": "Journal number + date of birth. Your date, shift and centre are on it", "telugu": "హాల్ టికెట్ ఇప్పుడే డౌన్‌లోడ్ చేసుకోండి"},
+    {"kicker": "SCHEDULE", "big": "3-7 Jan", "text": "Paper-I: 3 & 5 Jan. Paper-II: 4, 6 & 7 Jan", "note": "Paper-II Social 4 Jan, Maths-Science 6 & 7 Jan"},
+    {"kicker": "SHIFTS", "big": "9:00 AM", "text": "Morning 9:00-11:30. Afternoon 2:00-4:30", "note": "2 hours 30 minutes per paper"},
+    {"kicker": "PAPER", "big": "150", "text": "MCQs, 150 marks. No negative marking, as reported"},
+    {"kicker": "QUALIFYING MARKS", "big": "60%", "text": "General/EWS. BC 50%, SC/ST/PH 40%", "telugu": "జనరల్ కి 60 శాతం మార్కులు అవసరం"},
+    {"kicker": "CARRY", "text": "Printed hall ticket + original photo ID", "note": "No entry without the hall ticket. Reach early."}
+  ],
+  "question": "Paper-I or Paper-II? Comment yours",
+  "source": "tgtet.aptonline.in schedule + news reports, 29 Dec 2026",
+  "poster": {"headline": "TG TET hall tickets out: CBT from 3 Jan", "sub": "About 1.13 lakh candidates | 3 to 7 January 2027", "cards": [["Download", "tgtet.aptonline.in. Your date, shift and centre are on the ticket."], ["Schedule", "Paper-I: 3 & 5 Jan. Paper-II: 4, 6 & 7 Jan. 9:00-11:30 / 2:00-4:30."], ["Carry", "Printed hall ticket + original photo ID. Pass: Gen 60%, BC 50%, SC/ST 40%."]]}
+}
