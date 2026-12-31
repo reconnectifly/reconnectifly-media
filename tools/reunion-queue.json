@@ -81,9 +81,10 @@
    "name": "P.R. Government College",
    "city": "Kakinada",
    "state": "Andhra Pradesh",
-   "used": null,
+   "used": "2026-12-31",
    "app_name": "Pithapur Rajah's Government College (Autonomous)",
-   "app_year": "1884"
+   "app_year": "1884",
+   "note": "Aug 1884 start backed by Pithapuram Rajah (PRGC Gender Audit Report, Wikipedia). Wikipedia: 1852 middle school, college Aug 1884; audit: high school Aug 1884"
   },
   {
    "kind": "school",

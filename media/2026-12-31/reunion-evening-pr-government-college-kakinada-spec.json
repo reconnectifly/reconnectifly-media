@@ -1,0 +1,20 @@
+{
+  "kind": "college",
+  "name": "P.R. Government College",
+  "name_size": 80,
+  "place": "Kakinada, Andhra Pradesh",
+  "since": "1884",
+  "hook_te": "ఈ కాలేజీలో చదివారా?",
+  "fact": {
+    "big": "1884",
+    "text": "its story as P.R. began in August 1884, backed by the Rajah of Pithapuram",
+    "note": "That's the P.R.: Pithapur Rajah's"
+  },
+  "memory": [
+    "Same canteen tea.",
+    "Same notes swap.",
+    "Same farewell day."
+  ],
+  "gap_te": "కాలేజీ స్నేహితులను మళ్ళీ కలుద్దాం",
+  "source": "PRGC official report, Wikipedia"
+}
