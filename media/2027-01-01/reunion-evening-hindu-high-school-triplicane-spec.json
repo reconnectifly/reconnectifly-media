@@ -1,0 +1,10 @@
+{
+  "kind": "school",
+  "name": "Hindu High School",
+  "name_size": 90,
+  "place": "Triplicane, Chennai, Tamil Nadu",
+  "since": "1852",
+  "fact": {"big": "2", "text": "small schools, one Tamil and one Telugu, joined as one in 1860", "note": "Which language class did you love most?"},
+  "memory": ["Same front row.", "Same PT period.", "Same water bottle."],
+  "source": "School history pages, Wikipedia"
+}
