@@ -1,0 +1,69 @@
+{
+ "category": "DEFENCE JOBS",
+ "hook": {
+  "top": "IAF Agniveervayu 2027",
+  "big": "12 Jan",
+  "label": "online registration opens",
+  "sub": "Last date 1 Feb. Inter pass",
+  "telugu": "ఇంటర్ పాస్ అయితే ఎయిర్ ఫోర్స్ ఉద్యోగం"
+ },
+ "slides": [
+  {
+   "kicker": "WHO CAN APPLY",
+   "big": "50%",
+   "text": "Inter marks, plus 50% in English",
+   "note": "Science: Maths, Physics, English. Other streams also eligible",
+   "telugu": "సైన్స్ కాకపోయినా అప్లై చేయొచ్చు"
+  },
+  {
+   "kicker": "OPEN TO",
+   "text": "Unmarried men and women",
+   "note": "Min height 152 cm. Check DOB window in the notice"
+  },
+  {
+   "kicker": "PAY",
+   "big": "Rs 30,000",
+   "text": "Monthly package in year 1, rising to Rs 40,000",
+   "note": "70% in hand, 30% to Seva Nidhi corpus"
+  },
+  {
+   "kicker": "AFTER 4 YEARS",
+   "big": "10.04 L",
+   "text": "Seva Nidhi, approx. Up to 25% retained",
+   "note": "Plus Rs 48 lakh life cover in service",
+   "telugu": "4 ఏళ్ల తర్వాత సుమారు 10 లక్షలు"
+  },
+  {
+   "kicker": "EXAM",
+   "big": "27-30 Mar",
+   "text": "Phase 1 online test, as reported",
+   "note": "Admit card 2-3 days before"
+  },
+  {
+   "kicker": "APPLY ONLINE",
+   "big": "Rs 550",
+   "text": "Fee + GST. Apply only on the official IAF site",
+   "note": "iafrecruitment.edcil.co.in. No agents needed"
+  }
+ ],
+ "question": "Science or Non-Science, which will you write?",
+ "source": "IAF Agniveervayu notice (as reported)",
+ "poster": {
+  "headline": "IAF Agniveervayu: apply 12 Jan - 1 Feb",
+  "sub": "Intake 01/2028 | iafrecruitment.edcil.co.in",
+  "cards": [
+   [
+    "Eligibility",
+    "Inter with 50% and 50% in English (or diploma). Unmarried men and women."
+   ],
+   [
+    "Pay",
+    "Rs 30,000 a month in year 1 to Rs 40,000 in year 4. Seva Nidhi approx. Rs 10.04 lakh."
+   ],
+   [
+    "Apply",
+    "Online only. Fee Rs 550 + GST. Phase 1 exam 27-30 Mar (as reported). No agents."
+   ]
+  ]
+ }
+}
