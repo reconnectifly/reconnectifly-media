@@ -1,0 +1,29 @@
+{
+ "category": "AP POLICE",
+ "hook": {
+  "top": "AP Police Constable exam",
+  "big": "28 Feb",
+  "label": "new prelims date (was 31 Jan)",
+  "sub": "SI prelims moved to 28 Mar",
+  "telugu": "పోలీస్ పరీక్ష తేదీలు మారాయి"
+ },
+ "slides": [
+  {"kicker": "CONSTABLE PRELIMS", "big": "28 Feb", "text": "Sunday 28 Feb 2027, 10 AM to 1 PM", "note": "Civil & AR constables, Firemen, Warders. Earlier date: 31 Jan", "telugu": "కానిస్టేబుల్ పరీక్ష ఫిబ్రవరి 28న"},
+  {"kicker": "SI PRELIMS", "big": "28 Mar", "text": "Sunday 28 Mar 2027, two papers of 3 hours", "note": "Paper I 10 AM to 1 PM. Paper II 2:30 PM to 5:30 PM. Earlier: 28 Feb"},
+  {"kicker": "TOTAL POSTS", "big": "1,534", "text": "378 SI posts + 1,156 constable-level posts", "note": "SI: 253 Civil, 116 AR, 9 SPF"},
+  {"kicker": "CONSTABLE-LEVEL", "big": "1,156", "text": "542 Civil, 285 AR, 158 Firemen, 171 Warders", "note": "Warders: 150 men, 21 women"},
+  {"kicker": "WHY THE CHANGE", "text": "Upper age limit raised and apply date extended", "note": "As reported from the SLPRB press note of Dec 2026", "telugu": "వయో పరిమితి పెంపు వల్ల తేదీల మార్పు"},
+  {"kicker": "HALL TICKETS", "text": "Date not announced yet. Watch slprb.ap.gov.in", "note": "Use only the official site. No agents needed"}
+ ],
+ "question": "Constable or SI, which are you writing?",
+ "source": "SLPRB AP press note (as reported)",
+ "poster": {
+  "headline": "AP Police prelims: new dates",
+  "sub": "Constable 28 Feb | SI 28 Mar 2027 | slprb.ap.gov.in",
+  "cards": [
+   ["Constable", "Prelims Sun 28 Feb 2027, 10 AM-1 PM (was 31 Jan). Civil, AR, Firemen, Warders."],
+   ["SI", "Prelims Sun 28 Mar 2027, two papers: 10 AM-1 PM and 2:30-5:30 PM (was 28 Feb)."],
+   ["Posts", "1,534 in all: 378 SI + 1,156 constable-level. Hall ticket date yet to be announced."]
+  ]
+ }
+}
