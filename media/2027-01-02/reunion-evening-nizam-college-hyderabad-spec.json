@@ -1,0 +1,11 @@
+{
+  "kind": "college",
+  "name": "Nizam College",
+  "place": "Basheerbagh, Hyderabad, Telangana",
+  "since": "1887",
+  "hook_te": "ఈ కాలేజీలో చదివారా?",
+  "fact": {"big": "60", "text": "years with Madras University, before joining Osmania University in 1947", "note": "Which building was your classroom?"},
+  "memory": ["Same college bus.", "Same back bench.", "Same Irani chai."],
+  "gap_te": "కాలేజీ మిత్రులను మళ్ళీ కలుద్దాం",
+  "source": "nizamcollege.ac.in, Osmania University"
+}

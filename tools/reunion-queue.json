@@ -99,9 +99,10 @@
       "name": "Nizam College",
       "city": "Hyderabad",
       "state": "Telangana",
-      "used": null,
+      "used": "2027-01-02",
       "app_name": "Nizam College, Basheerbagh",
-      "app_year": "1887"
+      "app_year": "1887",
+      "note": "1887 merger of Hyderabad School and Madarsa-i-Aliya; Madras University 60 yrs; OU constituent 19 Feb 1947 (nizamcollege.ac.in, osmania.ac.in, Wikipedia)"
     },
     {
       "kind": "school",
